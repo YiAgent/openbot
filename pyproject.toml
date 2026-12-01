@@ -32,7 +32,7 @@ dependencies = [
     "redis>=5",
     "sqlalchemy[asyncio]>=2.0",
     "asyncpg>=0.31.0",
-    "langgraph-checkpoint-postgres>=2.0",
+    "langgraph-checkpoint-postgres>=3.2.1",
     "alembic>=1.18.5",
     # LLM — multi-vendor LiteLLM (PRD §13 #10)
     "litellm>=1.50",
